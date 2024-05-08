@@ -1,6 +1,3 @@
-Cluster Profile for CDU Ada
-===========================
-
 Charles Darwin University Ada cluster system uses SLURM workload manager.
 
 The SLURM profile that comes with vvg-base is modified and tested for Ada,
