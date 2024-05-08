@@ -4,6 +4,11 @@ Welcome to the vivaxGEN Base Utility (vvg-base) Wiki!
 Setting Up Snakemake Cluster Profile
 ------------------------------------
 
+* `PBSPro Profile for NCI Gadi </vivaxgen/vvg-base/wiki/Cluster-Profile-for-NCI-Gadi>`_
+
+* `SLURM Profile for CDU Ada </vivaxgen/vvg-base/wiki/Cluster-Profile-for-CDU-Ada>`_
+
+
 
 
 
