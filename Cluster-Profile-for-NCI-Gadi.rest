@@ -1,0 +1,26 @@
+
+NCI Gadi uses Altair's PBSPro workload manager.
+
+The PBSPro profile that comes with vvg-base should work with Gadi PBSPro,
+however some additional setting must be performed since the qsub command
+requires some additional flags/arguments to be able to access the storage
+devices.
+
+In case that the installation did not detect PBSPro, execute the following
+command::
+
+    $VVGBIN/set-cluster-profile.py --profile-env $VVG_REPODIR/etc/
+
+Under an active enviroment, create a source file
+``$VVG_BASEDIR/etc/bashrc.d/95-cluster-extra-flags``
+with the following content::
+
+    export SNAKEMAKE_CLUSTER_EXTRA_FLAGS="-l storage:YOUR_STORAGE_SETTINGS"
+
+Reactivate the environment and check whether the environment variable
+is properly exported::
+
+    echo $SNAKEMAKE_CLUSTER_EXTRA_FLAGS
+
+The above command should print the correct value of the environment variable.
+
