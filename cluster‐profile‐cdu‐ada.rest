@@ -1,0 +1,14 @@
+Cluster Profile for CDU Ada
+===========================
+
+Charles Darwin University Ada cluster system uses SLURM workload manager.
+
+The SLURM profile that comes with vvg-base is modified and tested for Ada,
+so it should work out of the box.
+
+In case that SLURM is not detected during installation, execute the following
+command (under an activated environment)::
+
+    $VVGBIN/set-snakemake-profile.py --profile-env $VVG_BASEDIR/etc/snakemake-profiles/slurm/99-snakemake-profile
+
+
