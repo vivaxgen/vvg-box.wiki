@@ -9,7 +9,7 @@ devices.
 In case that the installation did not detect PBSPro, execute the following
 command::
 
-    $VVGBIN/set-cluster-profile.py --profile-env $VVG_REPODIR/etc/
+    $VVGBIN/set-cluster-profile.py --profile-source-file $VVG_REPODIR/etc/snakemake-profiles/pbspro/99-snakemake-profile
 
 Under an active enviroment, create a source file
 ``$VVG_BASEDIR/etc/bashrc.d/95-cluster-extra-flags``
