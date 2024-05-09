@@ -6,6 +6,6 @@ so it should work out of the box.
 In case that SLURM is not detected during installation, execute the following
 command (under an activated environment)::
 
-    $VVGBIN/set-snakemake-profile.py --profile-env $VVG_BASEDIR/etc/snakemake-profiles/slurm/99-snakemake-profile
+    $VVGBIN/set-snakemake-profile.py --profile-source-file $VVG_BASEDIR/etc/snakemake-profiles/slurm/99-snakemake-profile
 
 
